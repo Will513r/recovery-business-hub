@@ -84,11 +84,21 @@ if ($robots_directive !== '' && !headers_sent()) {
         $org_schema = [
             "@context" => "https://schema.org",
             "@type" => "Organization",
+            "@id" => "https://www.recoverybusinesshub.com/#org",
             "name" => "Recovery Business Hub",
             "url" => "https://www.recoverybusinesshub.com/",
             "logo" => "https://www.recoverybusinesshub.com/logo-keytag.png",
+            // Same @id heywillray.com and techdadmedia.com use for Will, so
+            // Google reads all of them as one person (2026-11-28).
+            "founder" => [
+                "@type" => "Person",
+                "@id" => "https://heywillray.com/#will",
+                "name" => "Will Ray",
+                "url" => "https://heywillray.com/about"
+            ],
             "sameAs" => [
                 "https://www.facebook.com/profile.php?id=61575303073968",
+                "https://www.instagram.com/recoverybusinesshub/",
                 "https://www.youtube.com/channel/UC9QdgPlsyMsmk37yRq_V98w"
             ]
         ];
