@@ -947,6 +947,7 @@ footer .wrap { display: flex; flex-direction: column; gap: 1.5rem; }
 .footer-links a { color: var(--concrete); }
 footer .footer-help { margin: 0; font-weight: 600; }
 footer .footer-credit { margin: 0; font-size: 0.85rem; color: #C4C4BE; }
+footer .footer-credit a { color: inherit; text-decoration: underline; }
 footer .footer-rule { height: var(--stroke); background: var(--concrete); opacity: 0.35; border: 0; margin: 0; }
 footer :focus-visible { outline-color: var(--concrete); }
 
