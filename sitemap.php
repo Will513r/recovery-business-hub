@@ -23,7 +23,7 @@ $static_pages = [
 ];
 
 // Real dates. Static pages take the date their own file last changed in git
-// (tools/gen-sitemap-lastmod.php). This used to stamp the current time on all 7 pages,
+// (the master gen-sitemap-lastmod.php). This used to stamp the current time on all 7 pages,
 // so every crawl said they changed that minute (B15). A page with no entry gets no
 // <lastmod>. Listings use their own database dates, never today.
 $file_dates = is_file(__DIR__ . '/sitemap-lastmod.php') ? (require __DIR__ . '/sitemap-lastmod.php') : [];
