@@ -1,7 +1,7 @@
 <footer>
     <div class="wrap">
         <div class="footer-top">
-            <p class="footer-brand">recovery<br>business hub</p>
+            <p class="footer-brand">recovery<br>business<br>hub<span class="footer-brand__dot">.</span></p>
             <ul class="footer-links">
                 <li><a href="/jobs">Jobs</a></li>
                 <li><a href="/businesses">Businesses</a></li>

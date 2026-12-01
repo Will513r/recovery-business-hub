@@ -140,7 +140,7 @@ if ($business) {
         "@context" => "https://schema.org",
         "@type" => "LocalBusiness",
         "name" => $business['name'],
-        "image" => !empty($business['logo']) ? "https://www.recoverybusinesshub.com/" . ltrim($business['logo'], '/') : "https://www.recoverybusinesshub.com/logo-keytag.png",
+        "image" => !empty($business['logo']) ? "https://www.recoverybusinesshub.com/" . ltrim($business['logo'], '/') : "https://www.recoverybusinesshub.com/rbh-logo-square.png",
         "description" => strip_tags($business['description']),
         "url" => !empty($business['website']) ? $business['website'] : "https://www.recoverybusinesshub.com/business/" . $business['slug'] . "/"
     ];

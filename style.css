@@ -45,6 +45,8 @@
   --tag-green: #1E8A4C;
   --tag-green-text: #17703D;
   --tag-blue: #2563A8;
+  --navy: #1B2F5E;
+  --navy-bright: #3A86FF;
   --tag-orange: #F26B1D;
   --tag-orange-hover: #FF7B2E;
   --muted: #4A4A47;
@@ -64,8 +66,8 @@
   --primary-color: var(--ink);
   --text-main: var(--ink);
   --text-muted: var(--muted);
-  --accent-color: var(--tag-green-text);
-  --button-color: var(--tag-green-text);
+  --accent-color: var(--navy);
+  --button-color: var(--navy);
   --border-color: var(--border);
   --surface-bg: var(--tag-white);
   --accent-bg: var(--concrete);
@@ -214,7 +216,7 @@ header {
 }
 
 .logo { display: inline-flex; align-items: center; text-decoration: none; }
-.logo svg { display: block; width: 230px; height: auto; max-width: 100%; }
+.logo img { display: block; height: 56px; width: auto; }
 
 .nav-links {
   list-style: none;
@@ -547,9 +549,9 @@ textarea {
   padding: 0.1rem 0.55rem;
   font-size: 0.8rem;
   font-weight: 600;
-  color: var(--tag-green-text);
+  color: var(--navy);
   background: var(--tag-white);
-  border: 1.5px solid var(--tag-green);
+  border: 1.5px solid var(--navy);
   border-radius: var(--radius);
 }
 .badge-verified {
@@ -558,13 +560,13 @@ textarea {
   gap: 0.35rem;
   font-size: 0.85rem;
   font-weight: 600;
-  color: var(--tag-green-text);
+  color: var(--navy);
 }
 .badge-verified::before {
   content: '';
   width: 5px;
   height: 10px;
-  border: solid var(--tag-green-text);
+  border: solid var(--navy);
   border-width: 0 2px 2px 0;
   transform: rotate(45deg) translate(-1px, -1px);
   margin-right: 2px;
@@ -1064,7 +1066,7 @@ footer :focus-visible { outline-color: var(--concrete); }
     cursor: pointer;
     padding: 0;
   }
-  .logo svg { width: 200px; }
+  .logo img { height: 48px; }
 }
 
 @media (max-width: 420px) {
@@ -1085,7 +1087,7 @@ footer :focus-visible { outline-color: var(--concrete); }
 }
 
 @media (min-width: 769px) {
-  .logo svg { width: 250px; }
+  .logo img { height: 64px; }
   .card-grid { grid-template-columns: repeat(2, 1fr); }
   .tag-card__top .biz-logo,
   .tag-card__top .logo-placeholder { width: 64px; height: 64px; }
@@ -1253,3 +1255,6 @@ footer :focus-visible { outline-color: var(--concrete); }
 .more-businesses ul { list-style: none; margin: 0 0 0.75rem; padding: 0; }
 .more-businesses li { padding: 0.35rem 0; }
 .more-businesses li a { font-weight: 700; }
+
+/* Footer wordmark matches the logo: blue period (2026-12-01) */
+.footer-brand__dot { color: var(--navy-bright); }

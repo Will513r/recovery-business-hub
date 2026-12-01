@@ -3,7 +3,7 @@ $seo_title       = isset($page_title)       ? htmlspecialchars($page_title) . ' 
 $seo_description = isset($page_description) ? htmlspecialchars($page_description) : 'Jobs from employers who hire people in recovery or with a record, and a list of businesses owned by people in recovery. Cincinnati, Dayton and Northern Kentucky first. Free.';
 
 // 1. Default share image (absolute URL)
-$default_image_url = "https://www.recoverybusinesshub.com/og-share.png";
+$default_image_url = "https://www.recoverybusinesshub.com/og-share-navy.png";
 
 // 2. If a specific page (like profile.php) provided an image, use it. Otherwise, use default.
 $og_image_url = isset($seo_image) ? $seo_image : $default_image_url;
@@ -87,7 +87,7 @@ if ($robots_directive !== '' && !headers_sent()) {
             "@id" => "https://www.recoverybusinesshub.com/#org",
             "name" => "Recovery Business Hub",
             "url" => "https://www.recoverybusinesshub.com/",
-            "logo" => "https://www.recoverybusinesshub.com/logo-keytag.png",
+            "logo" => "https://www.recoverybusinesshub.com/rbh-logo-square.png",
             // Same @id heywillray.com and techdadmedia.com use for Will, so
             // Google reads all of them as one person (2026-11-28).
             "founder" => [
@@ -119,14 +119,8 @@ if ($robots_directive !== '' && !headers_sent()) {
 
     <header>
         <nav class="navbar" aria-label="Main">
-            <a href="/" class="logo" aria-label="Recovery Business Hub, home">
-                <svg viewBox="0 0 340 44" role="img" aria-hidden="true" focusable="false">
-                    <path d="M22 4 H20 A16 16 0 0 0 4 20 V24 A16 16 0 0 0 20 40 H22 Z" fill="#1E8A4C" stroke="#141414" stroke-width="2.5" stroke-linejoin="round"/>
-                    <circle cx="15" cy="22" r="4" fill="#ECECE8" stroke="#141414" stroke-width="2.5"/>
-                    <path d="M22 4 H48 A4 4 0 0 1 52 8 V36 A4 4 0 0 1 48 40 H22 Z" fill="#FFFFFF" stroke="#141414" stroke-width="2.5" stroke-linejoin="round"/>
-                    <path d="M29 16 H44 M29 25 H38" stroke="#141414" stroke-width="2.5" stroke-linecap="round"/>
-                    <text x="64" y="30" font-family="'Bricolage Grotesque', Arial, sans-serif" font-weight="800" font-size="24" letter-spacing="-0.4" fill="#141414">recovery business hub</text>
-                </svg>
+            <a href="/" class="logo" aria-label="Recovery Business Hub, home" data-logo="navy-wordmark">
+                <img src="/rbh-logo.svg" alt="recovery business hub" width="443" height="266">
             </a>
 
             <button class="menu-toggle" aria-label="Open navigation menu">
