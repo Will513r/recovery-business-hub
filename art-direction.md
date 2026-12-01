@@ -24,7 +24,9 @@ No NA or AA logos, names, slogans or tag wording anywhere. The shape and the col
 | Dominant | Concrete | `#ECECE8` | Page background |
 | Dominant | Ink | `#141414` | Text, borders, black tags |
 | Dominant | Tag white | `#FFFFFF` | Card faces, form fields |
-| Support | Tag green | `#1E8A4C` fill, `#17703D` text | "Said yes" policy, success |
+| Brand | Navy | `#1B2F5E` | Logo, Hiring flag, Verified badge, accent (2026-12-01) |
+| Brand | Bright blue | `#3A86FF` | The period in the logo only |
+| Support | Tag green | `#1E8A4C` fill, `#17703D` text | "Said yes" policy, Open now, success |
 | Accent | Tag orange | `#F26B1D` | The one action per screen (Find work, Post a job, Apply). Ink text on it, never white (white fails contrast) |
 
 Tag stub colors carry meaning. They never get explained on the site, they just stay consistent:
@@ -41,7 +43,7 @@ Source: `assets/keytag.svg`. A horizontal tag: colored stub on the left with a p
 It shows up:
 1. Every job card and every business card is a tag (stub + face).
 2. Hero: a short stack of three tags fanned on a ring (one job, one business, one blank "yours here").
-3. Favicon and small logo mark: a single tag. (Full logo: keep or redo is Will's call, still open.)
+3. Not the logo. Will dropped the key tag logo 2026-12-01.
 4. Empty states and the 404: a lone blank tag.
 5. Section dividers: a thin ink line ending in a ring.
 
@@ -75,3 +77,7 @@ It shows up:
 ## Ban list
 
 No navy (the old `#0C1B33` look is gone), no navy-plus-teal, no glows, no side-tab borders on cards, no plain rounded-card grids as the only layout, no emoji icons, no cream backgrounds, no italic accent words, no numbered 01/02/03 labels, no monospace labels, no pill buttons (6px corners). No recovery fellowship logos or slogans. If a page could be dropped into any other site and look fine, it's wrong. Redo it.
+
+## Logo (Will, 2026-12-01)
+
+Stacked lowercase `recovery / business / hub.` in Bricolage Grotesque 800, navy `#1B2F5E`, period in bright blue `#3A86FF`. Text is outlined in the files. Square mark: `rbh.` on navy. Site files: `rbh-logo.svg` (header), `rbh-logo-square.png` (schema), `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `og-share-navy.png`. Masters and every size: vault `02-Brands/Recovery-Business-Hub/logo/`.
