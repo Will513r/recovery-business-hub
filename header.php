@@ -113,6 +113,7 @@ if ($robots_directive !== '' && !headers_sent()) {
             <?php echo $schema_json; ?>
         </script>
     <?php endif; ?>
+    <script defer src="https://stats.techdadmedia.com/tdm-insights.js" data-website-id="b7a0ffad-5bcb-4d7e-b27c-b4611bd95844"></script>
 </head>
 
 <body>
